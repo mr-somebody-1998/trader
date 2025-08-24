@@ -44,7 +44,7 @@ class RedislHandler(logging.StreamHandler):
         content = str(message.msg)
         self.redis_client.publish(self.channel, content)
 
-
+#test
 if __name__ == '__main__':
     os.path.exists(app_dir.user_log_dir) or os.makedirs(app_dir.user_log_dir)
     log_file = os.path.join(app_dir.user_log_dir, 'trader.log')
